@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manjari K V — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <span class="nav-logo">MKV<span class="teal">.</span></span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow"><span class="teal">//</span> Integrated M.Tech Software Engineering · VIT Vellore</p>
+      <h1 class="hero-name">
+        <span id="typed-name"></span><span class="cursor">|</span>
+      </h1>
+      <p class="hero-tagline">
+        Building <span class="teal">scalable backend systems</span> with Java &amp; Spring Boot.<br />
+        From REST APIs to distributed architectures — I engineer for scale.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-ghost">Get in Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num teal">25+</span>
+          <span class="stat-label">RESTful APIs Built</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num teal">30%</span>
+          <span class="stat-label">Throughput Gain</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num teal">3</span>
+          <span class="stat-label">Enterprise Projects</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-terminal">
+      <div class="terminal-header">
+        <span class="t-dot red"></span>
+        <span class="t-dot yellow"></span>
+        <span class="t-dot green"></span>
+        <span class="t-title">ManjariKV ~ backend</span>
+      </div>
+      <div class="terminal-body">
+        <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">java --version</span></div>
+        <div class="t-line t-out">openjdk 21.0.2 2024-01-16</div>
+        <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">git log --oneline -3</span></div>
+        <div class="t-line t-out"><span class="teal">a3f2c1d</span> feat: add RBAC auth layer</div>
+        <div class="t-line t-out"><span class="teal">b7e9102</span> perf: optimize SQL queries</div>
+        <div class="t-line t-out"><span class="teal">c4d8fa3</span> feat: ERP inventory sync</div>
+        <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">./run-server.sh</span></div>
+        <div class="t-line t-out teal">✓ Spring Boot started on port 8080</div>
+        <div class="t-line t-out teal">✓ PostgreSQL connected</div>
+        <div class="t-line t-out teal">✓ All services healthy</div>
+        <div class="t-line"><span class="t-prompt">$</span> <span class="t-cursor-blink">▌</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label"><span class="teal">//</span> 001 &nbsp; About</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-heading">Backend engineer.<br />Systems thinker.</h2>
+          <p>I'm Manjari, a 3rd-year Integrated M.Tech Software Engineering student at VIT Vellore. My work lives at the intersection of clean architecture and real-world scale — building systems that don't just work, but work under pressure.</p>
+          <p>I gravitate toward the backend: designing APIs, modeling data, tuning queries, and reasoning about concurrency. When I'm not writing Java, I'm thinking about how to make distributed systems fault-tolerant and services maintainable.</p>
+          <p>Currently seeking a <span class="teal">Software Engineering Internship</span> to apply backend skills to enterprise-scale challenges.</p>
+        </div>
+        <div class="about-stack">
+          <div class="stack-card">
+            <div class="stack-icon">⚙️</div>
+            <h3>Backend Systems</h3>
+            <p>Spring Boot, REST APIs, Microservices, JPA/Hibernate</p>
+          </div>
+          <div class="stack-card">
+            <div class="stack-icon">🗃️</div>
+            <h3>Data Layer</h3>
+            <p>PostgreSQL, SQL optimization, relational schema design</p>
+          </div>
+          <div class="stack-card">
+            <div class="stack-icon">🔀</div>
+            <h3>Concurrency</h3>
+            <p>Multithreading, synchronization, blocking queues, distributed systems</p>
+          </div>
+          <div class="stack-card">
+            <div class="stack-icon">🔒</div>
+            <h3>Security</h3>
+            <p>RBAC, authentication mechanisms, secure API design</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label"><span class="teal">//</span> 002 &nbsp; Skills</div>
+      <h2 class="section-heading">Technical toolkit</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3 class="skill-group-title">Languages</h3>
+          <div class="skill-tags">
+            <span class="tag tag-primary">Java</span>
+            <span class="tag">C</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Backend</h3>
+          <div class="skill-tags">
+            <span class="tag tag-primary">Spring Boot</span>
+            <span class="tag tag-primary">REST APIs</span>
+            <span class="tag">Microservices</span>
+            <span class="tag">Hibernate / JPA</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Databases</h3>
+          <div class="skill-tags">
+            <span class="tag tag-primary">PostgreSQL</span>
+            <span class="tag">DBMS</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Systems &amp; Concurrency</h3>
+          <div class="skill-tags">
+            <span class="tag">Multithreading</span>
+            <span class="tag">Synchronization</span>
+            <span class="tag">Distributed Systems</span>
+            <span class="tag">Fault Tolerance</span>
+            <span class="tag">Scalability</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">CS Fundamentals</h3>
+          <div class="skill-tags">
+            <span class="tag">DSA</span>
+            <span class="tag">Operating Systems</span>
+            <span class="tag">Computer Networks</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3 class="skill-group-title">Tools</h3>
+          <div class="skill-tags">
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">Postman</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label"><span class="teal">//</span> 003 &nbsp; Projects</div>
+      <h2 class="section-heading">What I've built</h2>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-badge">Featured</div>
+          <div class="project-meta">
+            <span class="project-type">Enterprise Backend</span>
+          </div>
+          <h3>ERP System — Backend</h3>
+          <p class="project-desc">A full-scale ERP backend covering HR, Inventory, Sales, and Finance modules. Built with a layered Spring Boot architecture, transactional order workflows, and real-time inventory synchronization.</p>
+          <ul class="project-highlights">
+            <li><span class="teal">→</span> 25+ RESTful APIs with layered architecture</li>
+            <li><span class="teal">→</span> RBAC &amp; auth for enterprise access control</li>
+            <li><span class="teal">→</span> Order lifecycle: Placed → Approved → Shipped</li>
+            <li><span class="teal">→</span> Optimized SQL queries &amp; service-layer performance</li>
+          </ul>
+          <div class="project-stack">
+            <span class="chip">Java</span>
+            <span class="chip">Spring Boot</span>
+            <span class="chip">Hibernate/JPA</span>
+            <span class="chip">PostgreSQL</span>
+            <span class="chip">RBAC</span>
+          </div>
+          <a href="https://github.com/manjarikv19" target="_blank" class="project-link">View on GitHub →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-meta">
+            <span class="project-type">Productivity Tool</span>
+          </div>
+          <h3>Placement Application Tracker</h3>
+          <p class="project-desc">A backend application to manage and track placement applications efficiently. Designed with clean modular service layers, validated endpoints, and optimized relational schemas.</p>
+          <ul class="project-highlights">
+            <li><span class="teal">→</span> CRUD operations with full Postman test coverage</li>
+            <li><span class="teal">→</span> Modular controllers &amp; exception handling</li>
+            <li><span class="teal">→</span> Optimized SQL for reliable data retrieval</li>
+          </ul>
+          <div class="project-stack">
+            <span class="chip">Spring Boot</span>
+            <span class="chip">REST APIs</span>
+            <span class="chip">PostgreSQL</span>
+            <span class="chip">Postman</span>
+          </div>
+          <a href="https://github.com/manjarikv19" target="_blank" class="project-link">View on GitHub →</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-meta">
+            <span class="project-type">Systems Programming</span>
+          </div>
+          <h3>Multithreaded Log Processing System</h3>
+          <p class="project-desc">A concurrent log processing engine using Producer–Consumer architecture for parallel task execution at scale. Designed to handle high-load scenarios with minimal latency overhead.</p>
+          <ul class="project-highlights">
+            <li><span class="teal">→</span> <strong class="teal">30% throughput increase</strong> under high load</li>
+            <li><span class="teal">→</span> Blocking queues &amp; thread synchronization</li>
+            <li><span class="teal">→</span> Scalable for large-scale log processing</li>
+          </ul>
+          <div class="project-stack">
+            <span class="chip">Java</span>
+            <span class="chip">Multithreading</span>
+            <span class="chip">Producer-Consumer</span>
+            <span class="chip">Concurrency</span>
+          </div>
+          <a href="https://github.com/manjarikv19" target="_blank" class="project-link">View on GitHub →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="container">
+      <div class="section-label"><span class="teal">//</span> 004 &nbsp; Education</div>
+      <h2 class="section-heading">Academic background</h2>
+      <div class="edu-timeline">
+        <div class="edu-item current">
+          <div class="edu-dot"></div>
+          <div class="edu-content">
+            <div class="edu-period">2022 – 2027</div>
+            <h3>Integrated M.Tech Software Engineering</h3>
+            <p class="edu-school">Vellore Institute of Technology, Vellore</p>
+            <p class="edu-grade">CGPA: <span class="teal">7.21 / 10</span></p>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-dot"></div>
+          <div class="edu-content">
+            <div class="edu-period">2021 – 2022</div>
+            <h3>Class XII</h3>
+            <p class="edu-school">Sai Guruji Matric Hr Sec School</p>
+            <p class="edu-grade">Score: <span class="teal">79%</span></p>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-dot"></div>
+          <div class="edu-content">
+            <div class="edu-period">2019 – 2020</div>
+            <h3>Class X</h3>
+            <p class="edu-school">Sai Guruji Matric Hr Sec School</p>
+            <p class="edu-grade">Score: <span class="teal">88.4%</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="certs-section">
+        <h3 class="certs-heading">Certifications</h3>
+        <div class="certs-grid">
+          <div class="cert-card">
+            <div class="cert-icon">🤖</div>
+            <div>
+              <p class="cert-name">Artificial Intelligence</p>
+              <p class="cert-issuer">Rinex · 2025</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon">🧠</div>
+            <div>
+              <p class="cert-name">Artificial Intelligence Internship</p>
+              <p class="cert-issuer">Rinex · 2025</p>
+            </div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon">🔐</div>
+            <div>
+              <p class="cert-name">Cyber Security &amp; Ethical Hacking</p>
+              <p class="cert-issuer">Rinex · 2025</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label"><span class="teal">//</span> 005 &nbsp; Contact</div>
+      <div class="contact-inner">
+        <h2 class="section-heading">Let's build something.</h2>
+        <p class="contact-sub">Open to internship opportunities in backend / software engineering. Reach out and let's talk.</p>
+        <div class="contact-links">
+          <a href="mailto:manjarikv19@gmail.com" class="contact-item">
+            <span class="contact-icon">✉</span>
+            <span>manjarikv19@gmail.com</span>
+          </a>
+          <a href="tel:+919025996689" class="contact-item">
+            <span class="contact-icon">📞</span>
+            <span>+91 90259 96689</span>
+          </a>
+          <a href="https://github.com/manjarikv19" target="_blank" class="contact-item">
+            <span class="contact-icon">⌥</span>
+            <span>github.com/manjarikv19</span>
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="contact-item">
+            <span class="contact-icon">in</span>
+            <span>LinkedIn</span>
+          </a>
+        </div>
+        <a href="mailto:manjarikv19@gmail.com" class="btn-primary btn-large">Send me a message →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <span class="nav-logo">MKV<span class="teal">.</span></span>
+      <p class="footer-copy">Designed &amp; built by Manjari K V · 2025</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
